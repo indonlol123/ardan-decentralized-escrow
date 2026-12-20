@@ -33,3 +33,9 @@ Smart contract deployment, payable constructors, access control with `msg.sender
 
 ## Front-end
 Open `frontend/index.html`, connect MetaMask on Sepolia, enter arbiter and beneficiary addresses, deploy an escrow with a deposit, then approve release as the arbiter.
+
+## Live deployment
+- Network: Ethereum Sepolia
+- Escrow contract: `0x8433371B5EC77Ee41D774776F2236b5fc1589388`
+- Front-end: https://indonlol123.github.io/ardan-decentralized-escrow/frontend/index.html
+- The deployed escrow was approved by the arbiter and released its balance to the beneficiary.
