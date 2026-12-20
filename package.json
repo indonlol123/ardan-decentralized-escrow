@@ -1,0 +1,1 @@
+{"name":"ardan-decentralized-escrow","version":"1.0.0","description":"Decentralized escrow dApp built for Alchemy Ethereum Developer Bootcamp certification","scripts":{"compile":"hardhat compile","test":"hardhat test","deploy:local":"hardhat run scripts/deploy.js"},"devDependencies":{"@nomicfoundation/hardhat-toolbox":"^2.0.0","hardhat":"^2.12.4"}}
